@@ -1,4 +1,4 @@
-# Happyscribe
+# Subtitle Workshop
 
 ### About
 
@@ -14,8 +14,7 @@ Its beta version runs on Windows, Mac, or Linux operating systems and can be dow
 1. Open the Subtitle Workshop application
 2. Click on Video > Open
 3. Select the video file and click Open
-
-If 
+ 
 
 
 
@@ -24,6 +23,6 @@ If
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
-![](https://github.com/CMJuliana/portfolio/blob/8836498c6fcb0870656d88dea5f8de1a53c675b5/trees.jpg)
+
 
 Welcome to the portfolio wiki!
