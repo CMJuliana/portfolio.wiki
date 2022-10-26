@@ -16,7 +16,7 @@ Its beta version runs on Windows, Mac, or Linux operating systems and can be dow
 3. Select the video file and click Open
  
 
-
+[juliana.carvalhomartinez@gmail.com](mailto:juliana.carvalhomartinez@gmail.com)
 
 
 | col1 | col2 | col3 |
