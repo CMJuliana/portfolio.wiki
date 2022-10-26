@@ -19,17 +19,14 @@ Its beta version runs on Windows, Mac, or Linux operating systems and features:
 * Integrated video player with preview functions
 * Simple and customizable interface
 
-
-
-
-
 ### Getting started
 
 #### Loading a video
 1. Open the Subtitle Workshop application
-2. Click on Video > Open
+2. Click on Movie> Open
 3. Select the video file and click Open
  
+
 
 [juliana.carvalhomartinez@gmail.com](mailto:juliana.carvalhomartinez@gmail.com)
 
