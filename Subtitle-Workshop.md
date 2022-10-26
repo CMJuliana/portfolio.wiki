@@ -1,16 +1,15 @@
-# Subtitle Workshop
 
-## Table of Contents
+# Table of Contents
 1. [About](#about)
 2. [Features](#features)
 3. [Getting Started](#getting-started)
 
 
-### About
+## About
 
 Subtitle Workshop is a free subtitle editing tool that supports many subtitle formats. It is a simple and resourceful application that can be downloaded from its official [website](https://www.uruworks.net/download.html).
 
-### Features
+## Features
 Its beta version runs on Windows, Mac, or Linux operating systems and features:
 
 * Spell-checking 
@@ -19,13 +18,34 @@ Its beta version runs on Windows, Mac, or Linux operating systems and features:
 * Integrated video player with preview functions
 * Simple and customizable interface
 
-### Getting started
+## Getting started
 
-#### Loading a video
+The following tasks will get you to execute basic functions of the software.
+
+
+### Loading a video
+
+For loading the video you want to create or edit subtitles follow the steps described in this page.
+
 1. Open the Subtitle Workshop application
 2. Click on Movie> Open
 3. Select the video file and click Open
+
+You should see the video loaded on the video player.
+
  
+![Screenshot new video](https://github.com/CMJuliana/portfolio/blob/6766a4a16c44b09546956e1be8fe4dd2d3308769/Open%20movie.png)
+
+### Creating the first subtitle
+
+To start subtitling your video follow the steps described in this page.
+
+#### Prerequisites
+
+Your video must be already loaded on the application.
+
+#### Steps
+
 
 
 [juliana.carvalhomartinez@gmail.com](mailto:juliana.carvalhomartinez@gmail.com)
