@@ -1,11 +1,26 @@
 # Subtitle Workshop
 
+## Table of Contents
+1. [About](#about)
+2. [Features](#features)
+3. [Getting Started](#getting-started)
+
+
 ### About
 
-Subtitle Workshop is a free subtitle editing tool that supports all subtitle formats and provides easy timing operations.
-The tool features spell-checking using the NHunspell engine and preview functions in an intuitive and simple interface.
+Subtitle Workshop is a free subtitle editing tool that supports many subtitle formats. It is a simple and resourceful application that can be downloaded from its official [website](https://www.uruworks.net/download.html).
 
-Its beta version runs on Windows, Mac, or Linux operating systems and can be downloaded from Subtitle Workshop's official [website](https://www.uruworks.net/download.html).
+### Features
+Its beta version runs on Windows, Mac, or Linux operating systems and features:
+
+* Spell-checking 
+* Smart line adjusting
+* Search and replace
+* Integrated video player with preview functions
+* Simple and customizable interface
+
+
+
 
 
 ### Getting started
@@ -18,6 +33,11 @@ Its beta version runs on Windows, Mac, or Linux operating systems and can be dow
 
 [juliana.carvalhomartinez@gmail.com](mailto:juliana.carvalhomartinez@gmail.com)
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Vtss9P36goI"> 
+		<img src="https://img.youtube.com/vi/Vtss9P36goI/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
 
 | col1 | col2 | col3 |
 --- | --- | ---
