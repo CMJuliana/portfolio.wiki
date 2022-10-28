@@ -5,6 +5,8 @@
 1. [About](#about)
 2. [Features](#features)
 3. [Getting Started](#getting-started)
+4. [Loading a video](#loading-a-video)
+5. [Creating the first subtitle](#creating-the-first-subtitle)
 
 
 ## About
@@ -31,13 +33,14 @@ The following tasks will get you to execute the basic functions of the software.
 For loading the video you want to create or edit subtitles follow the steps described in this page.
 
 1. Open the Subtitle Workshop application
-2. Click on Movie> Open (Ctrl+P)
+2. Click on Movie> Open (Ctrl+P)<br>
+![Screenshot new video](https://github.com/CMJuliana/portfolio/blob/6766a4a16c44b09546956e1be8fe4dd2d3308769/Open%20movie.png)
 3. Select the video file and click Open
 
 You should see the video loaded on the video player.
 
  
-![Screenshot new video](https://github.com/CMJuliana/portfolio/blob/6766a4a16c44b09546956e1be8fe4dd2d3308769/Open%20movie.png)
+
 
 ### Creating the first subtitle
 
@@ -48,9 +51,14 @@ To start subtitling your video follow the steps described on this page.
 Your video must be already loaded on the application.
 
 #### Steps
-1. Click on File> New Subtitle (Ctrl+N)
+1. Click on File> New Subtitle (Ctrl+N)<br>
+
 NOTE: To avoid exhibition problems, create now a new "infinite line" following the steps below
-2.
+2. Click on insert to add a new line and type "END"
+3. Click on Ctrl+D and choose option "+" 
+4. Insert the value 23:59:59,999 
+5. Apply it for selected subtitles
+
 
 
 [juliana.carvalhomartinez@gmail.com](mailto:juliana.carvalhomartinez@gmail.com)
