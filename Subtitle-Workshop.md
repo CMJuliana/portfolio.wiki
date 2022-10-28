@@ -1,4 +1,4 @@
-![SW Functions](https://github.com/CMJuliana/portfolio/blob/9e259811db093740341080331f47d6f163fd125e/SW_Functions_.jpg)
+![SW Functions](https://github.com/CMJuliana/portfolio/blob/897e7298292252f909b9cb5139f933284d4fcc4e/SW_Functions.jpg)
 
 
 # Table of Contents
