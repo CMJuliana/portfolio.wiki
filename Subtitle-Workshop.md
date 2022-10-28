@@ -1,4 +1,4 @@
-
+![SW Functions](https://github.com/CMJuliana/portfolio/blob/9e259811db093740341080331f47d6f163fd125e/SW_Functions_.jpg)
 
 
 # Table of Contents
@@ -14,6 +14,7 @@ Subtitle Workshop is a free subtitle editing tool that supports many subtitle fo
 ## Features
 Its beta version runs on Windows, Mac, or Linux operating systems and features:
 
+* Translation mode
 * Spell-checking 
 * Smart line adjusting
 * Search and replace
@@ -22,7 +23,7 @@ Its beta version runs on Windows, Mac, or Linux operating systems and features:
 
 ## Getting started
 
-The following tasks will get you to execute basic functions of the software.
+The following tasks will get you to execute the basic functions of the software.
 
 
 ### Loading a video
@@ -30,7 +31,7 @@ The following tasks will get you to execute basic functions of the software.
 For loading the video you want to create or edit subtitles follow the steps described in this page.
 
 1. Open the Subtitle Workshop application
-2. Click on Movie> Open
+2. Click on Movie> Open (Ctrl+P)
 3. Select the video file and click Open
 
 You should see the video loaded on the video player.
@@ -40,14 +41,16 @@ You should see the video loaded on the video player.
 
 ### Creating the first subtitle
 
-To start subtitling your video follow the steps described in this page.
+To start subtitling your video follow the steps described on this page.
 
 #### Prerequisites
 
 Your video must be already loaded on the application.
 
 #### Steps
-
+1. Click on File> New Subtitle (Ctrl+N)
+NOTE: To avoid exhibition problems, create now a new "infinite line" following the steps below
+2.
 
 
 [juliana.carvalhomartinez@gmail.com](mailto:juliana.carvalhomartinez@gmail.com)
