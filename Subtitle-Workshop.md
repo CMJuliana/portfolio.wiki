@@ -7,6 +7,8 @@
 3. [Getting Started](#getting-started)
 4. [Loading a video](#loading-a-video)
 5. [Creating the first subtitle](#creating-the-first-subtitle)
+6. [Inserting a new line](#inserting-a-new-line)
+7. [Timing the subtitle](#timing-the-subtitle)
 
 
 ## About
@@ -44,13 +46,13 @@ You should see the video loaded on the video player.
 
 To start subtitling your video follow the steps described on this page.
 
-1. Click on File> New Subtitle (Ctrl+N)<br>
+1. Click on File > New Subtitle (Ctrl+N)<br>
 
 #### NOTE: 
 SW works based on the time of the last subtitle. If the last subtitle line has a time that is less than any other checked subtitle, all subtitles from this value onwards will not be shown. To avoid this problem, create now a new "infinite line" following the steps below<br> 
 
-2. Click on insert to add a new line and type "END"<br>
-3. Click on Ctrl+D and choose option "+" <br>
+2. Press **Insert** to add a new line and type "END"<br>
+3. Press **Ctrl+D** keys and choose option "+" <br>
 4. Insert the value 23:59:59,999 <br>
 5. Apply it for selected subtitles<br>
 
@@ -58,23 +60,25 @@ SW works based on the time of the last subtitle. If the last subtitle line has a
 ![Infinite line](https://github.com/CMJuliana/portfolio/blob/a5cdf71c3341a5f9388bf2175f36d041e6dc322d/END.png)
 
 ## Inserting a new line
-To insert a new line below the current one press **insert**
+* To insert a new line below the current one press **Insert**<br>
+* To insert a new line above the current line press **Shift+Insert**
+
+## Timing the subtitle
+* To sync the subtitle show time, press **Alt+C** keys
+* To sync the subtitle hide time, press **Alt+V** keys
 
 
 
 
+
+
+
+Contact the author<br>
 [juliana.carvalhomartinez@gmail.com](mailto:juliana.carvalhomartinez@gmail.com)
 
-<div align="left"> 
-	<a href="https://www.youtube.com/watch?v=Vtss9P36goI"> 
-		<img src="https://img.youtube.com/vi/Vtss9P36goI/0.jpg" style="width:100%;"> 
-	</a> 
-</div>
-
-| col1 | col2 | col3 |
---- | --- | ---
-| col1 text | col2 text | col3 text |
 
 
 
-Welcome to the portfolio wiki!
+
+
+
