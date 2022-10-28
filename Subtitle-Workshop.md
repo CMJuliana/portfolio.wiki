@@ -53,11 +53,12 @@ Your video must be already loaded on the application.
 #### Steps
 1. Click on File> New Subtitle (Ctrl+N)<br>
 
-NOTE: To avoid exhibition problems, create now a new "infinite line" following the steps below
-2. Click on insert to add a new line and type "END"
-3. Click on Ctrl+D and choose option "+" 
-4. Insert the value 23:59:59,999 
-5. Apply it for selected subtitles
+NOTE: To avoid exhibition problems, create now a new "infinite line" following the steps below<br> 
+2. Click on insert to add a new line and type "END"<br>
+3. Click on Ctrl+D and choose option "+" <br>
+4. Insert the value 23:59:59,999 <br>
+5. Apply it for selected subtitles<br>
+![Infinite line](https://github.com/CMJuliana/portfolio/blob/a5cdf71c3341a5f9388bf2175f36d041e6dc322d/END.png)
 
 
 
