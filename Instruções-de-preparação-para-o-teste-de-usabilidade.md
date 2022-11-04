@@ -2,5 +2,5 @@ Siga as instruções descritas abaixo para poder começar o teste. O teste em si
 
 ### Como usar Loom para gravar o teste
 
-1.	Acesse o site [www.loom.com](http://www.loom.com/) 
-2.	Faça Login/ Inicie sessão com seu e-mail de usuário e senha
+1. Acesse o site [www.loom.com](http://www.loom.com/) 
+2. Faça Login/ Inicie sessão com o e-mail de voluntario e senha 
