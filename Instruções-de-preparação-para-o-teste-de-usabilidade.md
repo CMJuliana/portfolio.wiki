@@ -18,7 +18,7 @@ Siga as instruções descritas abaixo para poder começar o teste. O teste em si
 
 5.	Escolha a opção para compartilhar a tela/ecrã inteira
 
-6.	Abra o produto que será testado e siga as orientações do “Protocolo Think Aloud”
+6.	Abra o produto que será testado e siga as orientações do [Protocolo Think Aloud](https://github.com/CMJuliana/portfolio/wiki/Protocolo-Think-Aloud#protocolo-think-aloud)
 7.	Para terminar a gravação do vídeo clique no botão quadrado de cor vermelha que estará posicionado na parte inferior esquerda da sua tela/ecrã
 
 ![Imagem 5](https://github.com/CMJuliana/portfolio/blob/e94998234bedad35e0c7cf5c7044b7e137195911/Loom5.png) 
