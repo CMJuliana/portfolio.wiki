@@ -91,7 +91,7 @@ Command line example:
   ```bash
   ls -al
 
-
+<br>
 
 Output example:
 
