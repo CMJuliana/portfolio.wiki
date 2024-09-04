@@ -4,7 +4,7 @@ I am Juliana Carvalho, a cross-cultural **Technical Writer** with expertise in c
 
 I author documentation with a commitment to enhancing user experience through precise and accessible content. 
 
-Here you will find a series of documentation samples to 
+In this portfolio, you'll find a collection of documentation samples designed to demonstrate my skills and expertise in crafting clear, user-centered materials.
 
 
 # Table of Contents
