@@ -7,9 +7,10 @@ I author documentation with a commitment to enhancing user experience through pr
 
 # Table of Contents
 1. [How to Master Technical Documentation](#master-tech-writing)
-2. [Think -Aloud Protocol Instructions (Portuguese)](https://github.com/CMJuliana/portfolio/wiki/Protocolo-Think-Aloud)
-3. [Usability Testing Instructions (Portuguese)](https://github.com/CMJuliana/portfolio/wiki/Instru%C3%A7%C3%B5es-de-prepara%C3%A7%C3%A3o-para-o-teste-de-usabilidade)
-3. [Subtitle Workshop Quick Guide](https://github.com/CMJuliana/portfolio/wiki/Subtitle-Workshop) 
+2. [Subtitle Workshop Quick Guide](https://github.com/CMJuliana/portfolio/wiki/Subtitle-Workshop) 
+3. [Think -Aloud Protocol Instructions (Portuguese)](https://github.com/CMJuliana/portfolio/wiki/Protocolo-Think-Aloud)
+4. [Usability Testing Instructions (Portuguese)](https://github.com/CMJuliana/portfolio/wiki/Instru%C3%A7%C3%B5es-de-prepara%C3%A7%C3%A3o-para-o-teste-de-usabilidade)
+
 
 
 
