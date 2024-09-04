@@ -86,9 +86,17 @@ A well-designed layout enhances readability and helps users find information qui
 - **Highlighting:** Use bold or italics to emphasize important points.
 - **Code Block:** Provide code samples in code blocks to facilitate easy copying and usage. Ensure that code snippets are well-formatted and include comments where necessary to clarify their purpose and functionality.
 
-To include a command-line snippet in your documentation:
+Command line example:
 
   ```bash
   ls -al
 
+Output example:
+
+  ```bash
+  drwxr-xr-x  5 user group 4096 Sep  4 12:34 .
+  drwxr-xr-x  3 user group 4096 Sep  4 11:50 ..
+  -rw-r--r--  1 user group   23 Sep  4 12:00 file1.txt
+  drwxr-xr-x  2 user group 4096 Sep  4 12:01 directory1
+  -rw-r--r--  1 user group  102 Sep  4 12:03 .hiddenfile
 
