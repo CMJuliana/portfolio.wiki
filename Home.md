@@ -9,7 +9,7 @@ I author documentation with a commitment to enhancing user experience through pr
 1. [How to Master Technical Documentation](#master-tech-writing)
 2. [Think-Aloud Protocol Instructions (Portuguese)](#Protocolo-Think-Aloud)
 3. [Subtitle Workshop Quick Guide](#Subtitle-Workshop)
-
+[Think -Aloud Protocol Instructions (Portuguese)](https://github.com/CMJuliana/portfolio/wiki/Subtitle-Workshop)
 
 Feel free to reach out to me for any inquiries or collaboration opportunities:
 
