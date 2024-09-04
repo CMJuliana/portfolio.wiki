@@ -37,6 +37,7 @@ For loading the video where you want to create or edit subtitles follow the step
 2. Click on Movie > Open (Ctrl+P)<br>
 
 ![Screenshot new video](https://github.com/CMJuliana/portfolio/blob/6766a4a16c44b09546956e1be8fe4dd2d3308769/Open%20movie.png)<br>
+
 3. Select the video file and click **Open**
 
 You should see the video loaded on the video player.
@@ -47,6 +48,8 @@ You should see the video loaded on the video player.
 To start subtitling your video follow the steps described on this page.
 
 1. Click on File > New Subtitle (Ctrl+N)<br>
+
+![new line](https://github.com/CMJuliana/portfolio/blob/main/New%20subtitle.png)<br>
 
 #### NOTE: 
 SW works based on the time of the last subtitle. If the last subtitle line has a time that is less than any other checked subtitle, all subtitles from this value onwards will not be shown. To avoid this problem, create now a new "infinite line" following the steps below<br> 
