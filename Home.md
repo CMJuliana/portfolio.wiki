@@ -4,6 +4,8 @@ I am Juliana Carvalho, a cross-cultural **Technical Writer** with expertise in c
 
 I author documentation with a commitment to enhancing user experience through precise and accessible content. 
 
+Here you will find a series of documentation samples to 
+
 
 # Table of Contents
 1. [How to Master Technical Documentation](#master-tech-writing)
