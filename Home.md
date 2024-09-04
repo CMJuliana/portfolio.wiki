@@ -1,4 +1,4 @@
-Welcome to my technical documentation portfolio!
+### Welcome to my technical documentation portfolio!
 
 I am Juliana Carvalho, a cross-cultural Technical Writer with expertise in creating clear, user-centered documentation and training materials. My work is grounded in a 'docs-as-code' approach, ensuring that content is not only precise and accessible but also seamlessly integrated into the development process.
 
