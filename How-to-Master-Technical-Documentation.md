@@ -107,6 +107,10 @@ Visual aids such as diagrams, charts, and screenshots can greatly enhance unders
 - **Screenshots:** Include annotated screenshots to guide users through tasks.
 - **Charts:** Use bar charts, pie charts, or line graphs to represent data.
 
+Reference diagram example:
+
+![Screenshot new video](https://github.com/CMJuliana/portfolio/blob/main/plain_language.png)<br>
+
 ### Best Practices
 
 - **Simplicity:** Keep visuals simple and focused on key information.
