@@ -111,6 +111,11 @@ Reference diagram example:
 
 ![Screenshot new video](https://github.com/CMJuliana/portfolio/blob/main/plain_language.png)<br>
 
+Screenshot example:
+
+![new line](https://github.com/CMJuliana/portfolio/blob/main/New%20subtitle.png)<br>
+_Adding a new subtitle_
+
 ### Best Practices
 
 - **Simplicity:** Keep visuals simple and focused on key information.
